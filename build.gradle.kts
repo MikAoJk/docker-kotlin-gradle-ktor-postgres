@@ -12,7 +12,7 @@ val jacksonVersion = "3.3.0"
 val hikariCPVersion = "7.1.0"
 val flywayVersion = "13.13.0"
 val otjPgEmbeddedVersion = "1.1.3"
-val postgresVersion = "42.7.14"
+val postgresVersion = "42.7.15"
 
 val javaVersion = JvmTarget.JVM_25
 
