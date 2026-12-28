@@ -6,7 +6,7 @@ version = "1.0.0"
 
 val ktorVersion = "3.6.2"
 val junitJupiterVersion = "6.1.3"
-val logbackVersion = "1.6.8"
+val logbackVersion = "1.6.10"
 val logstashEncoderVersion = "9.0"
 val jacksonVersion = "3.3.1"
 val hikariCPVersion = "7.1.0"
